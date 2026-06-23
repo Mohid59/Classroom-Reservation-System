@@ -1,5 +1,7 @@
 # Classroom Reservation System
 
+**GitHub Repository:** https://github.com/Mohid59/Classroom-Reservation-System
+
 A Java desktop application that lets a university manage classrooms and book them
 for lectures, labs, and events — without double booking the same room.
 
