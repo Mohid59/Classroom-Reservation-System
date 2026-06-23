@@ -1,0 +1,12 @@
+# Compiled Java class files
+*.class
+
+# Build output
+/out/
+
+# IntelliJ IDEA files
+.idea/
+*.iml
+
+# macOS junk
+.DS_Store
