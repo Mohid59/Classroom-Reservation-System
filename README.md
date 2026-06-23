@@ -100,9 +100,13 @@ README.md
 
 ![Dashboard](screenshots/dashboard.png)
 
-_To add more: run the app, press `PrtScn` (or `Win+Shift+S`), and save images into
-the `screenshots/` folder as `login.png`, `classrooms.png`, and `reservations.png`,
-then reference them here the same way._
+### Classrooms tab
+
+![Classrooms](screenshots/classrooms.png)
+
+### Reservations tab
+
+![Reservations](screenshots/reservations.png)
 
 ## OOP Concepts Used
 
